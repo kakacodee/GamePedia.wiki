@@ -11,7 +11,8 @@
 ## Tela de Descrição do Jogo
 
 ### Após selecionar um jogo, esta tela fornece uma descrição abrangente e específica do título escolhido. Inclui informações como sinopse, desenvolvedor, plataformas e outros detalhes relevantes.
-![image](https://github.com/user-attachments/assets/ebb31e4c-a069-439f-8c3b-12bf68f0a7a5)
+![image](https://github.com/user-attachments/assets/ecd5af03-0c9a-4059-95c0-222901b6090a)
+
 
 
 <br>
