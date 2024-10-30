@@ -14,9 +14,6 @@
 ![image](https://github.com/user-attachments/assets/ecd5af03-0c9a-4059-95c0-222901b6090a)
 
 
-
-<br>
-
 ## 1)Image.asset
 ### Carrega e exibe uma imagem a partir do diretório de ativos do aplicativo.
 
