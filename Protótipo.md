@@ -1,1 +1,1 @@
-Welcome to the GamePedia wiki!
+6575
